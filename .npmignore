@@ -1,0 +1,14 @@
+# OSX
+.DS_Store
+
+# Node Module
+node_modules/
+
+#docs
+docs/
+
+# Example
+example/
+example-expo/
+
+android/build/
